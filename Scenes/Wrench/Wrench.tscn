@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dd8yg1yxhhpvd"]
+
+[ext_resource type="Script" uid="uid://btolkyhjotc1x" path="res://Scenes/Wrench/Wrench.gd" id="1_hk5bf"]
+[ext_resource type="Texture2D" uid="uid://dhjlek658ogpa" path="res://Assets/Wrench/Herramienta.png" id="1_mqfof"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_d5c3r"]
+radius = 6.999999
+height = 42.446358
+
+[node name="Wrench" type="Area2D" unique_id=542166613]
+script = ExtResource("1_hk5bf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1865662135]
+position = Vector2(-1, 0)
+rotation = -0.7679449
+texture = ExtResource("1_mqfof")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=3368172]
+shape = SubResource("CapsuleShape2D_d5c3r")

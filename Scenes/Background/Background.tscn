@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b745x0ief0tlw"]
+
+[ext_resource type="Texture2D" uid="uid://bncv411g6k7dc" path="res://Assets/background 3/origbig1.png" id="1_xn8du"]
+
+[node name="Background" type="Node2D" unique_id=861688751]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=603122320]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_xn8du")
+centered = false

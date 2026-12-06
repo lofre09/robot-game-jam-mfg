@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://o3kf4q60mqal"]
+
+[ext_resource type="PackedScene" uid="uid://8sovulajdmme" path="res://Scenes/Robot/Robot.tscn" id="1_gwu2e"]
+[ext_resource type="Script" uid="uid://c8xer01rkq3ed" path="res://Scenes/Game/Game.gd" id="1_xbxml"]
+[ext_resource type="PackedScene" uid="uid://b745x0ief0tlw" path="res://Scenes/Background/Background.tscn" id="2_xbxml"]
+[ext_resource type="PackedScene" uid="uid://dd8yg1yxhhpvd" path="res://Scenes/Wrench/Wrench.tscn" id="4_ln2h6"]
+
+[node name="Game" type="Node" unique_id=309760903]
+script = ExtResource("1_xbxml")
+
+[node name="Robot" parent="." unique_id=1336497214 instance=ExtResource("1_gwu2e")]
+z_index = 1
+position = Vector2(594, 571)
+scale = Vector2(6, 6)
+
+[node name="Background" parent="." unique_id=861688751 instance=ExtResource("2_xbxml")]
+
+[node name="Wrench" parent="." unique_id=228510404 instance=ExtResource("4_ln2h6")]
+position = Vector2(511, 64)
+scale = Vector2(2, 2)
